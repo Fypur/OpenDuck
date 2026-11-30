@@ -1,0 +1,37 @@
+<mujoco>
+  <worldbody>
+    <light pos="0 0 3" />
+
+    <geom type="plane" size="3 3 0.1" />
+
+    <body name="cart" pos="0 0 0.5">
+      <joint name="slider" type="slide" axis="1 0 0" damping="0.5" range="-1.5 1.5" />
+      <geom type="box" size="0.2 0.1 0.05" mass="1" />
+
+      <body name="pole" pos="0 0 0.05">
+        <joint name="hinge" type="hinge" axis="0 1 0" range="-60 60" />
+        <geom type="capsule" pos="0 0 0.2" size="0.02 0.2" mass="0.1" />
+      </body>
+
+    </body>
+
+    <camera name="side" pos="0 -3 1" xyaxes="1 0 0  0 0 1" mode="targetbody" target="cart" />
+
+  </worldbody>
+
+  <actuator>
+    <motor name="push" joint="slider" gear="1" ctrlrange="-10 10" />
+  </actuator>
+
+  <sensor>
+    <jointpos name="pole_angle" joint="hinge" />
+    <jointvel name="pole_speed" joint="hinge" />
+    <jointpos name="cart_pos" joint="slider" />
+    <jointvel name="cart_vel" joint="slider" />
+  </sensor>
+
+  <keyframe>
+    <key name="tilted" qpos="0 0.1" />
+  </keyframe>
+
+</mujoco>
