@@ -72,7 +72,7 @@ else:
     start = time.perf_counter()
 
     reset()
-    num_simulations = 10
+    num_simulations = 1
     time_to_survive = 60
     sim_time = 0
     step_count = 0

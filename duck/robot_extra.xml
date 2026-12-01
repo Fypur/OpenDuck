@@ -1,0 +1,5 @@
+<contact>
+    <exclude body1="head_assembly__configuration_no_accessories" body2="head_pitch_to_yaw" />
+    <exclude body1="right_roll_to_pitch_assembly" body2="trunk_assembly" />
+    <exclude body1="left_roll_to_pitch_assembly" body2="trunk_assembly" />
+</contact>
