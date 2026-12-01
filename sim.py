@@ -13,7 +13,7 @@ args = parser.parse_args()
 model = mujoco.MjModel.from_xml_path("duck/sim.xml")
 data = mujoco.MjData(model)
 
-print(model.keyframe("standing"))
+# print(model.keyframe("standing"))
 mujoco.mj_resetDataKeyframe(model, data, 0)
 
 def check_contacts():
