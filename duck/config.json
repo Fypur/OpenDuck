@@ -1,5 +1,5 @@
 {
-    "url": "https://cad.onshape.com/documents/21ea9133dbb94f2b9b786479/v/3dae273a3cbf6fa59a67f852/e/640c395996d7ef98d5da6de7",
+    "url": "https://cad.onshape.com/documents/21ea9133dbb94f2b9b786479/v/639e086c94f70167a7a6f6ce/e/640c395996d7ef98d5da6de7",
     "output_format": "mujoco",
     "configuration": "Configuration=no_accessories",
     "robot_name": "duck",
@@ -8,5 +8,11 @@
         "*": {
             "kp": 10
         }
+    },
+    "ignore": {
+        "*": "collision",
+        "!foot_bottom_tpu": "collision",
+        "passive_palonier": "visual",
+        "drive_palonier": "visual"
     }
 }

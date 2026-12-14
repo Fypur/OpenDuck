@@ -1,14 +1,6 @@
-# This is all pretty bad code that helped me learn how to use mujoco. Kept for posterity
-
 import time
 import mujoco
 import mujoco.viewer
-
-import argparse
-parser = argparse.ArgumentParser()
-parser.add_argument("--viewer", action="store_true")
-parser.add_argument("--video", action="store_true")
-args = parser.parse_args()
 
 model = mujoco.MjModel.from_xml_path("duck/sim.xml")
 data = mujoco.MjData(model)

@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <!-- Generated using onshape-to-robot -->
-<!-- Onshape https://cad.onshape.com/documents/21ea9133dbb94f2b9b786479/v/3dae273a3cbf6fa59a67f852/e/640c395996d7ef98d5da6de7 -->
+<!-- Onshape https://cad.onshape.com/documents/21ea9133dbb94f2b9b786479/v/639e086c94f70167a7a6f6ce/e/640c395996d7ef98d5da6de7 -->
 <mujoco model="duck">
   <compiler angle="radian" meshdir="assets" autolimits="true"/>
   <default>
@@ -28,100 +28,62 @@
       <inertial pos="-0.0483293 -9.99092e-05 0.0385482" mass="0.698526" fullinertia="0.00167648 0.00344455 0.00292695 -1.31717e-05 -2.96142e-05 -2.15487e-06"/>
       <!-- Part body_front -->
       <geom type="mesh" class="visual" pos="-0.019 0 0.0648909" quat="1 0 0 0" mesh="body_front" material="body_front_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 0 0.0648909" quat="1 0 0 0" mesh="body_front" material="body_front_material"/>
       <!-- Part usb_c_charger -->
       <geom type="mesh" class="visual" pos="-0.1263 -0.0257 0.0576079" quat="0.5 0.5 -0.5 0.5" mesh="usb_c_charger" material="usb_c_charger_material"/>
-      <geom type="mesh" class="collision" pos="-0.1263 -0.0257 0.0576079" quat="0.5 0.5 -0.5 0.5" mesh="usb_c_charger" material="usb_c_charger_material"/>
       <!-- Part body_back -->
       <geom type="mesh" class="visual" pos="-0.019 0 0.0648909" quat="1 0 0 0" mesh="body_back" material="body_back_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 0 0.0648909" quat="1 0 0 0" mesh="body_back" material="body_back_material"/>
       <!-- Part body_middle_bottom -->
       <geom type="mesh" class="visual" pos="-0.019 -0 0.0648909" quat="1 0 0 0" mesh="body_middle_bottom" material="body_middle_bottom_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 -0 0.0648909" quat="1 0 0 0" mesh="body_middle_bottom" material="body_middle_bottom_material"/>
       <!-- Part power_switch -->
       <geom type="mesh" class="visual" pos="-0.12034 -0 0.0899126" quat="0.901303 0 -0.433189 0" mesh="power_switch" material="power_switch_material"/>
-      <geom type="mesh" class="collision" pos="-0.12034 -0 0.0899126" quat="0.901303 0 -0.433189 0" mesh="power_switch" material="power_switch_material"/>
       <!-- Part bms -->
       <geom type="mesh" class="visual" pos="-0.0752028 -0.0249 0.0294899" quat="0.5 0.5 0.5 -0.5" mesh="bms" material="bms_material"/>
-      <geom type="mesh" class="collision" pos="-0.0752028 -0.0249 0.0294899" quat="0.5 0.5 0.5 -0.5" mesh="bms" material="bms_material"/>
       <!-- Part battery_pack_lid -->
       <geom type="mesh" class="visual" pos="-0.019 0 0.0648909" quat="1 -0 0 0" mesh="battery_pack_lid" material="battery_pack_lid_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 0 0.0648909" quat="1 -0 0 0" mesh="battery_pack_lid" material="battery_pack_lid_material"/>
       <!-- Part body_middle_top -->
       <geom type="mesh" class="visual" pos="-0.019 0 0.0648909" quat="1 0 0 0" mesh="body_middle_top" material="body_middle_top_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 0 0.0648909" quat="1 0 0 0" mesh="body_middle_top" material="body_middle_top_material"/>
       <!-- Part bno055 -->
       <geom type="mesh" class="visual" pos="-0.08711 0 0.0417909" quat="1 -0 -0 -0" mesh="bno055" material="bno055_material"/>
-      <geom type="mesh" class="collision" pos="-0.08711 0 0.0417909" quat="1 -0 -0 -0" mesh="bno055" material="bno055_material"/>
       <!-- Part roll_bearing -->
       <geom type="mesh" class="visual" pos="-0.019 -0 0.0648909" quat="1 0 0 0" mesh="roll_bearing" material="roll_bearing_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 -0 0.0648909" quat="1 0 0 0" mesh="roll_bearing" material="roll_bearing_material"/>
       <!-- Part trunk_bottom -->
       <geom type="mesh" class="visual" pos="-0.019 0 0.0648909" quat="1 -0 -0 0" mesh="trunk_bottom" material="trunk_bottom_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 0 0.0648909" quat="1 -0 -0 0" mesh="trunk_bottom" material="trunk_bottom_material"/>
       <!-- Part trunk_top -->
       <geom type="mesh" class="visual" pos="-0.019 -0 0.0648909" quat="1 -0 -0 0" mesh="trunk_top" material="trunk_top_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 -0 0.0648909" quat="1 -0 -0 0" mesh="trunk_top" material="trunk_top_material"/>
       <!-- Part board -->
       <geom type="mesh" class="visual" pos="-0.06349 0.0165 0.0603909" quat="0 -0 0 1" mesh="board" material="board_material"/>
-      <geom type="mesh" class="collision" pos="-0.06349 0.0165 0.0603909" quat="0 -0 0 1" mesh="board" material="board_material"/>
       <!-- Part roll_bearing_2 -->
       <geom type="mesh" class="visual" pos="-0.019 -0.07 0.0648909" quat="1 0 0 0" mesh="roll_bearing" material="roll_bearing_material"/>
-      <geom type="mesh" class="collision" pos="-0.019 -0.07 0.0648909" quat="1 0 0 0" mesh="roll_bearing" material="roll_bearing_material"/>
       <!-- Part cell -->
       <geom type="mesh" class="visual" pos="-0.129625 -0.0105 0.0653579" quat="0 -0.457466 -0.889227 0" mesh="cell" material="cell_material"/>
-      <geom type="mesh" class="collision" pos="-0.129625 -0.0105 0.0653579" quat="0 -0.457466 -0.889227 0" mesh="cell" material="cell_material"/>
       <!-- Part holder -->
       <geom type="mesh" class="visual" pos="-0.139625 -0.0635245 0.0317994" quat="0.707107 -0 0.707107 -0" mesh="holder" material="holder_material"/>
-      <geom type="mesh" class="collision" pos="-0.139625 -0.0635245 0.0317994" quat="0.707107 -0 0.707107 -0" mesh="holder" material="holder_material"/>
       <!-- Part cell_2 -->
       <geom type="mesh" class="visual" pos="-0.129625 0.0105 0.000357885" quat="0.930459 -0 0 0.366396" mesh="cell" material="cell_material"/>
-      <geom type="mesh" class="collision" pos="-0.129625 0.0105 0.000357885" quat="0.930459 -0 0 0.366396" mesh="cell" material="cell_material"/>
       <!-- Part wj_wk00_0123middlecase_56 -->
       <geom type="mesh" class="visual" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-      <geom type="mesh" class="collision" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
       <!-- Part drive_palonier -->
-      <geom type="mesh" class="visual" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="drive_palonier" material="drive_palonier_material"/>
-      <geom type="mesh" class="collision" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="drive_palonier" material="drive_palonier_material"/>
       <!-- Part wj_wk00_0124bottomcase_45 -->
       <geom type="mesh" class="visual" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-      <geom type="mesh" class="collision" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
       <!-- Part wj_wk00_0122topcabinetcase_95 -->
       <geom type="mesh" class="visual" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-      <geom type="mesh" class="collision" pos="0.001 0.0097 0.0645009" quat="0.707107 -0 0.707107 0" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
       <!-- Part passive_palonier -->
-      <geom type="mesh" class="visual" pos="0.001 0.0126 0.0645009" quat="0.707107 -0 0.707107 0" mesh="passive_palonier" material="passive_palonier_material"/>
-      <geom type="mesh" class="collision" pos="0.001 0.0126 0.0645009" quat="0.707107 -0 0.707107 0" mesh="passive_palonier" material="passive_palonier_material"/>
       <!-- Part wj_wk00_0123middlecase_56_2 -->
       <geom type="mesh" class="visual" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
       <!-- Part drive_palonier_2 -->
-      <geom type="mesh" class="visual" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="drive_palonier" material="drive_palonier_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="drive_palonier" material="drive_palonier_material"/>
       <!-- Part wj_wk00_0124bottomcase_45_2 -->
       <geom type="mesh" class="visual" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
       <!-- Part wj_wk00_0122topcabinetcase_95_2 -->
       <geom type="mesh" class="visual" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 -0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
       <!-- Part passive_palonier_2 -->
-      <geom type="mesh" class="visual" pos="-0.0445 -0.035 0.0524909" quat="0 0 0.707107 -0.707107" mesh="passive_palonier" material="passive_palonier_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 -0.035 0.0524909" quat="0 0 0.707107 -0.707107" mesh="passive_palonier" material="passive_palonier_material"/>
       <!-- Part wj_wk00_0123middlecase_56_3 -->
       <geom type="mesh" class="visual" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
       <!-- Part drive_palonier_3 -->
-      <geom type="mesh" class="visual" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="drive_palonier" material="drive_palonier_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="drive_palonier" material="drive_palonier_material"/>
       <!-- Part wj_wk00_0124bottomcase_45_3 -->
       <geom type="mesh" class="visual" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
       <!-- Part wj_wk00_0122topcabinetcase_95_3 -->
       <geom type="mesh" class="visual" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 0.035 0.0553909" quat="0 0 0.707107 -0.707107" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
       <!-- Part passive_palonier_3 -->
-      <geom type="mesh" class="visual" pos="-0.0445 0.035 0.0524909" quat="0 0 0.707107 -0.707107" mesh="passive_palonier" material="passive_palonier_material"/>
-      <geom type="mesh" class="collision" pos="-0.0445 0.035 0.0524909" quat="0 0 0.707107 -0.707107" mesh="passive_palonier" material="passive_palonier_material"/>
       <!-- Frame trunk -->
       <site group="3" name="trunk" pos="-0.024 -0 0.0881909" quat="1 -0 -0 -0"/>
       <!-- Frame imu -->
@@ -129,130 +91,89 @@
       <!-- Link hip_roll_assembly -->
       <body name="hip_roll_assembly" pos="-0.019 0.035 0.0459409" quat="1 0 -0 0">
         <!-- Joint from trunk_assembly to hip_roll_assembly -->
-        <joint axis="0 0 1" name="left_hip_yaw" type="hinge" range="-0.5235987755983779 0.5235987755982198"/>
+        <joint axis="0 0 1" name="left_hip_yaw" type="hinge" range="-0.5235987755986674 0.5235987755979302"/>
         <inertial pos="0.000795081 -5.46541e-06 -0.03306" mass="0.06648" fullinertia="2.44411e-05 2.81818e-05 1.42687e-05 2.357e-09 -3.81059e-07 -7.5e-09"/>
         <!-- Part roll_motor_bottom -->
         <geom type="mesh" class="visual" pos="-0 -0.035 0.01905" quat="1 -0 0 -0" mesh="roll_motor_bottom" material="roll_motor_bottom_material"/>
-        <geom type="mesh" class="collision" pos="-0 -0.035 0.01905" quat="1 -0 0 -0" mesh="roll_motor_bottom" material="roll_motor_bottom_material"/>
         <!-- Part roll_motor_top -->
         <geom type="mesh" class="visual" pos="0 -0.035 0.01905" quat="1 0 0 0" mesh="roll_motor_top" material="roll_motor_top_material"/>
-        <geom type="mesh" class="collision" pos="0 -0.035 0.01905" quat="1 0 0 0" mesh="roll_motor_top" material="roll_motor_top_material"/>
         <!-- Part wj_wk00_0123middlecase_56_4 -->
         <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
         <!-- Part drive_palonier_4 -->
-        <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
         <!-- Part wj_wk00_0124bottomcase_45_4 -->
         <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
         <!-- Part wj_wk00_0122topcabinetcase_95_4 -->
         <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
         <!-- Part passive_palonier_4 -->
-        <geom type="mesh" class="visual" pos="0.0125 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-        <geom type="mesh" class="collision" pos="0.0125 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
         <!-- Link left_roll_to_pitch_assembly -->
         <body name="left_roll_to_pitch_assembly" pos="0.01905 0 -0.046015" quat="0.5 -0.5 -0.5 0.5">
           <!-- Joint from hip_roll_assembly to left_roll_to_pitch_assembly -->
-          <joint axis="0 0 1" name="left_hip_roll" type="hinge" range="-0.43633231299858777 0.436332312998577"/>
+          <joint axis="0 0 1" name="left_hip_roll" type="hinge" range="-0.43633231299855574 0.43633231299860903"/>
           <inertial pos="0.0507497 -0.000407512 0.0204377" mass="0.07516" fullinertia="2.52682e-05 4.15738e-05 2.82869e-05 1.22744e-07 -7.32857e-07 -1.05692e-07"/>
           <!-- Part left_roll_to_pitch -->
           <geom type="mesh" class="visual" pos="-0.035 -0.065 0.01905" quat="0.5 0.5 0.5 -0.5" mesh="left_roll_to_pitch" material="left_roll_to_pitch_material"/>
-          <geom type="mesh" class="collision" pos="-0.035 -0.065 0.01905" quat="0.5 0.5 0.5 -0.5" mesh="left_roll_to_pitch" material="left_roll_to_pitch_material"/>
           <!-- Part wj_wk00_0123middlecase_56_5 -->
           <geom type="mesh" class="visual" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-          <geom type="mesh" class="collision" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
           <!-- Part drive_palonier_5 -->
-          <geom type="mesh" class="visual" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-          <geom type="mesh" class="collision" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
           <!-- Part wj_wk00_0124bottomcase_45_5 -->
           <geom type="mesh" class="visual" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-          <geom type="mesh" class="collision" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
           <!-- Part wj_wk00_0122topcabinetcase_95_5 -->
           <geom type="mesh" class="visual" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-          <geom type="mesh" class="collision" pos="0.0647 -0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
           <!-- Part passive_palonier_5 -->
-          <geom type="mesh" class="visual" pos="0.0676 0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-          <geom type="mesh" class="collision" pos="0.0676 0 0.00961" quat="0.5 0.5 0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
           <!-- Link knee_and_ankle_assembly -->
-          <body name="knee_and_ankle_assembly" pos="0.07415 -0 0.03511" quat="0 -0.707107 -0 0.707107">
+          <body name="knee_and_ankle_assembly" pos="0.07415 -0 0.03511" quat="9.7e-11 0.707107 -9.7e-11 -0.707107">
             <!-- Joint from left_roll_to_pitch_assembly to knee_and_ankle_assembly -->
-            <joint axis="0 0 1" name="left_hip_pitch" type="hinge" range="-1.2217304763960246 0.5235987755983049"/>
+            <joint axis="0 0 1" name="left_hip_pitch" type="hinge" range="-1.2217304766708645 0.5235987753234649"/>
             <inertial pos="0.00253369 -0.0390636 0.0102776" mass="0.12407" fullinertia="0.000211406 7.83759e-05 0.000225619 -2.68706e-05 3.81906e-06 2.08009e-05"/>
             <!-- Part left_cache -->
             <geom type="mesh" class="visual" pos="0.01606 0.065 0.10915" quat="0.707107 -0.707107 0 -0" mesh="left_cache" material="left_cache_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 0.065 0.10915" quat="0.707107 -0.707107 0 -0" mesh="left_cache" material="left_cache_material"/>
             <!-- Part leg_spacer -->
             <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10925" quat="0.707107 -0.707107 -0 -0" mesh="leg_spacer" material="leg_spacer_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10925" quat="0.707107 -0.707107 -0 -0" mesh="leg_spacer" material="leg_spacer_material"/>
             <!-- Part left_knee_to_ankle_right_sheet -->
             <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
             <!-- Part left_knee_to_ankle_left_sheet -->
-            <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
+            <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 -0 -0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
             <!-- Part wj_wk00_0123middlecase_56_6 -->
             <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-            <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
             <!-- Part drive_palonier_6 -->
-            <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-            <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
             <!-- Part wj_wk00_0124bottomcase_45_6 -->
             <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-            <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
             <!-- Part wj_wk00_0122topcabinetcase_95_6 -->
             <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-            <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
             <!-- Part passive_palonier_6 -->
-            <geom type="mesh" class="visual" pos="0 -0.05315 0.00665" quat="0.5 -0.5 -0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-            <geom type="mesh" class="collision" pos="0 -0.05315 0.00665" quat="0.5 -0.5 -0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
             <!-- Link knee_and_ankle_assembly_2 -->
-            <body name="knee_and_ankle_assembly_2" pos="-0 -0.07865 0.0001" quat="1 -0 -0 0">
+            <body name="knee_and_ankle_assembly_2" pos="-0 -0.07865 0.0001" quat="1 0 0 -2.75e-10">
               <!-- Joint from knee_and_ankle_assembly to knee_and_ankle_assembly_2 -->
-              <joint axis="0 0 1" name="left_knee" type="hinge" range="-1.5707963267949023 1.5707963267948908"/>
+              <joint axis="0 0 1" name="left_knee" type="hinge" range="-1.5707963262454907 1.5707963273443024"/>
               <inertial pos="5.01859e-06 -0.0577465 0.0181136" mass="0.07259" fullinertia="4.99575e-05 1.87273e-05 4.23932e-05 1.0382e-08 2.252e-09 8.8105e-08"/>
               <!-- Part leg_spacer_2 -->
               <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10925" quat="0.707107 -0.707107 0 0" mesh="leg_spacer" material="leg_spacer_material"/>
-              <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10925" quat="0.707107 -0.707107 0 0" mesh="leg_spacer" material="leg_spacer_material"/>
               <!-- Part left_knee_to_ankle_right_sheet_2 -->
               <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
-              <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
               <!-- Part left_knee_to_ankle_left_sheet_2 -->
-              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
-              <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
+              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 -0 -0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
               <!-- Part wj_wk00_0123middlecase_56_7 -->
-              <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
+              <geom type="mesh" class="visual" pos="0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
               <!-- Part drive_palonier_7 -->
-              <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
               <!-- Part wj_wk00_0124bottomcase_45_7 -->
-              <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
+              <geom type="mesh" class="visual" pos="0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
               <!-- Part wj_wk00_0122topcabinetcase_95_7 -->
-              <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
+              <geom type="mesh" class="visual" pos="0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
               <!-- Part passive_palonier_7 -->
-              <geom type="mesh" class="visual" pos="-0 -0.05315 0.00665" quat="0.5 -0.5 -0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00665" quat="0.5 -0.5 -0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
               <!-- Link foot_assembly -->
-              <body name="foot_assembly" pos="-0 -0.07865 0.0001" quat="1 0 -0 -0">
+              <body name="foot_assembly" pos="0 -0.07865 0.0001" quat="1 -0 0 1.37e-10">
                 <!-- Joint from knee_and_ankle_assembly_2 to foot_assembly -->
-                <joint axis="0 0 1" name="left_ankle" type="hinge" range="-1.5707963267948966 1.5707963267948966"/>
+                <joint axis="0 0 1" name="left_ankle" type="hinge" range="-1.5707963270694572 1.570796326520336"/>
                 <inertial pos="0.0110718 -0.0246608 0.0190626" mass="0.07524" fullinertia="1.87482e-05 6.74427e-05 6.061e-05 1.58839e-06 -6.524e-09 5.6739e-08"/>
                 <!-- Part foot_side -->
                 <geom type="mesh" class="visual" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_side" material="foot_side_material"/>
-                <geom type="mesh" class="collision" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_side" material="foot_side_material"/>
                 <!-- Part foot_bottom_tpu -->
                 <geom type="mesh" class="visual" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_tpu" material="foot_bottom_tpu_material"/>
                 <geom type="mesh" class="collision" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_tpu" material="foot_bottom_tpu_material"/>
                 <!-- Part foot_bottom_pla -->
                 <geom type="mesh" class="visual" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_pla" material="foot_bottom_pla_material"/>
-                <geom type="mesh" class="collision" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_pla" material="foot_bottom_pla_material"/>
                 <!-- Part foot_top -->
                 <geom type="mesh" class="visual" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_top" material="foot_top_material"/>
-                <geom type="mesh" class="collision" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_top" material="foot_top_material"/>
                 <!-- Frame left_foot -->
                 <site group="3" name="left_foot" pos="0.0005 -0.036225 0.01955" quat="0.707107 -0.707107 -0 0"/>
               </body>
@@ -267,25 +188,16 @@
         <inertial pos="-5.63137e-06 0.0492968 0.0181786" mass="0.06618" fullinertia="3.49456e-05 1.70231e-05 2.80043e-05 8.756e-09 -2.156e-09 -1.8519e-08"/>
         <!-- Part neck_left_sheet -->
         <geom type="mesh" class="visual" pos="-0.02 -0.02511 0.01905" quat="0.707107 -0.707107 0 0" mesh="neck_left_sheet" material="neck_left_sheet_material"/>
-        <geom type="mesh" class="collision" pos="-0.02 -0.02511 0.01905" quat="0.707107 -0.707107 0 0" mesh="neck_left_sheet" material="neck_left_sheet_material"/>
         <!-- Part neck_right_sheet -->
         <geom type="mesh" class="visual" pos="-0.02 -0.02511 0.01905" quat="0.707107 -0.707107 0 -0" mesh="neck_right_sheet" material="neck_right_sheet_material"/>
-        <geom type="mesh" class="collision" pos="-0.02 -0.02511 0.01905" quat="0.707107 -0.707107 0 -0" mesh="neck_right_sheet" material="neck_right_sheet_material"/>
         <!-- Part wj_wk00_0123middlecase_56_8 -->
         <geom type="mesh" class="visual" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-        <geom type="mesh" class="collision" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
         <!-- Part drive_palonier_8 -->
-        <geom type="mesh" class="visual" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-        <geom type="mesh" class="collision" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
         <!-- Part wj_wk00_0124bottomcase_45_8 -->
         <geom type="mesh" class="visual" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-        <geom type="mesh" class="collision" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
         <!-- Part wj_wk00_0122topcabinetcase_95_8 -->
         <geom type="mesh" class="visual" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-        <geom type="mesh" class="collision" pos="0 0.0405 0.00945" quat="0.5 -0.5 0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
         <!-- Part passive_palonier_8 -->
-        <geom type="mesh" class="visual" pos="-0 0.0405 0.00655" quat="0.5 -0.5 0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-        <geom type="mesh" class="collision" pos="-0 0.0405 0.00655" quat="0.5 -0.5 0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
         <!-- Link head_pitch_to_yaw -->
         <body name="head_pitch_to_yaw" pos="-0 0.066 0" quat="1 -0 -0 0">
           <!-- Joint from neck_pitch_assembly to head_pitch_to_yaw -->
@@ -293,7 +205,6 @@
           <inertial pos="-0.00766247 0.026015 0.0186681" mass="0.0169378" fullinertia="9.43036e-06 4.64763e-06 8.02915e-06 1.35195e-06 3.059e-08 -8.428e-08"/>
           <!-- Part head_pitch_to_yaw -->
           <geom type="mesh" class="visual" pos="-0.02 -0.09111 0.01905" quat="0.707107 -0.707107 -0 -0" mesh="head_pitch_to_yaw" material="head_pitch_to_yaw_material"/>
-          <geom type="mesh" class="collision" pos="-0.02 -0.09111 0.01905" quat="0.707107 -0.707107 -0 -0" mesh="head_pitch_to_yaw" material="head_pitch_to_yaw_material"/>
           <!-- Link neck_yaw_assembly -->
           <body name="neck_yaw_assembly" pos="-0 0.057 0.01905" quat="0.707107 -0.707107 0 0">
             <!-- Joint from head_pitch_to_yaw to neck_yaw_assembly -->
@@ -301,22 +212,14 @@
             <inertial pos="0.00412907 3.95745e-06 -0.0222828" mass="0.0918099" fullinertia="3.11706e-05 6.94935e-05 7.04025e-05 4.294e-09 -4.41251e-06 -3.82e-09"/>
             <!-- Part head_yaw_to_roll -->
             <geom type="mesh" class="visual" pos="-0.02 0 -0.14821" quat="1 -0 -0 0" mesh="head_yaw_to_roll" material="head_yaw_to_roll_material"/>
-            <geom type="mesh" class="collision" pos="-0.02 0 -0.14821" quat="1 -0 -0 0" mesh="head_yaw_to_roll" material="head_yaw_to_roll_material"/>
             <!-- Part wj_wk00_0123middlecase_56_9 -->
             <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-            <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
             <!-- Part drive_palonier_9 -->
-            <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="drive_palonier" material="drive_palonier_material"/>
-            <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="drive_palonier" material="drive_palonier_material"/>
             <!-- Part wj_wk00_0124bottomcase_45_9 -->
             <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-            <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
             <!-- Part wj_wk00_0122topcabinetcase_95_9 -->
             <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-            <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
             <!-- Part passive_palonier_9 -->
-            <geom type="mesh" class="visual" pos="0.0255 0 -0.00655" quat="0.707107 0.707107 -0 -0" mesh="passive_palonier" material="passive_palonier_material"/>
-            <geom type="mesh" class="collision" pos="0.0255 0 -0.00655" quat="0.707107 0.707107 -0 -0" mesh="passive_palonier" material="passive_palonier_material"/>
             <!-- Link head_assembly__configuration_no_accessories -->
             <body name="head_assembly__configuration_no_accessories" pos="0.04095 0 -0.01915" quat="0.707107 0 -0.707107 -0">
               <!-- Joint from neck_yaw_assembly to head_assembly__configuration_no_accessories -->
@@ -324,40 +227,26 @@
               <inertial pos="0.00770952 0.000689432 0.0256985" mass="0.349906" fullinertia="0.00205069 0.00143809 0.000904483 -4.49046e-06 8.45096e-05 3.39314e-06"/>
               <!-- Part head_bot_sheet -->
               <geom type="mesh" class="visual" pos="-0.12906 -0 0.06095" quat="0.707107 -0 0.707107 0" mesh="head_bot_sheet" material="head_bot_sheet_material"/>
-              <geom type="mesh" class="collision" pos="-0.12906 -0 0.06095" quat="0.707107 -0 0.707107 0" mesh="head_bot_sheet" material="head_bot_sheet_material"/>
               <!-- Part head_2 -->
               <geom type="mesh" class="visual" pos="-0.12906 -0 0.06095" quat="0.707107 -0 0.707107 0" mesh="head" material="head_material"/>
-              <geom type="mesh" class="collision" pos="-0.12906 -0 0.06095" quat="0.707107 -0 0.707107 0" mesh="head" material="head_material"/>
               <!-- Part head_roll_mount -->
               <geom type="mesh" class="visual" pos="-0.12906 -0 0.06095" quat="0.707107 -0 0.707107 0" mesh="head_roll_mount" material="head_roll_mount_material"/>
-              <geom type="mesh" class="collision" pos="-0.12906 -0 0.06095" quat="0.707107 -0 0.707107 0" mesh="head_roll_mount" material="head_roll_mount_material"/>
               <!-- Part raspberrypizerow -->
               <geom type="mesh" class="visual" pos="0.03205 0.048 0.00595" quat="0.5 0.5 -0.5 0.5" mesh="raspberrypizerow" material="raspberrypizerow_material"/>
-              <geom type="mesh" class="collision" pos="0.03205 0.048 0.00595" quat="0.5 0.5 -0.5 0.5" mesh="raspberrypizerow" material="raspberrypizerow_material"/>
               <!-- Part roll_bearing_3 -->
               <geom type="mesh" class="visual" pos="-0 -0.035 0.167325" quat="1 0 -0 0" mesh="roll_bearing" material="roll_bearing_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.035 0.167325" quat="1 0 -0 0" mesh="roll_bearing" material="roll_bearing_material"/>
               <!-- Part sg90 -->
               <geom type="mesh" class="visual" pos="-0.00624594 0.0331408 0.102812" quat="0.488321 -0.47889 -0.372991 -0.626964" mesh="sg90" material="sg90_material"/>
-              <geom type="mesh" class="collision" pos="-0.00624594 0.0331408 0.102812" quat="0.488321 -0.47889 -0.372991 -0.626964" mesh="sg90" material="sg90_material"/>
               <!-- Part sg90_2 -->
               <geom type="mesh" class="visual" pos="-0.00624594 -0.0331408 0.102812" quat="0.488321 0.47889 -0.372991 0.626964" mesh="sg90" material="sg90_material"/>
-              <geom type="mesh" class="collision" pos="-0.00624594 -0.0331408 0.102812" quat="0.488321 0.47889 -0.372991 0.626964" mesh="sg90" material="sg90_material"/>
               <!-- Part wj_wk00_0123middlecase_56_10 -->
               <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-              <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
               <!-- Part drive_palonier_10 -->
-              <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="drive_palonier" material="drive_palonier_material"/>
-              <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="drive_palonier" material="drive_palonier_material"/>
               <!-- Part wj_wk00_0124bottomcase_45_10 -->
               <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-              <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
               <!-- Part wj_wk00_0122topcabinetcase_95_10 -->
               <geom type="mesh" class="visual" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-              <geom type="mesh" class="collision" pos="0.0255 0 -0.00945" quat="0.707107 0.707107 -0 -0" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
               <!-- Part passive_palonier_10 -->
-              <geom type="mesh" class="visual" pos="0.0255 0 -0.00655" quat="0.707107 0.707107 -0 -0" mesh="passive_palonier" material="passive_palonier_material"/>
-              <geom type="mesh" class="collision" pos="0.0255 0 -0.00655" quat="0.707107 0.707107 -0 -0" mesh="passive_palonier" material="passive_palonier_material"/>
               <!-- Frame head -->
               <site group="3" name="head" pos="0.04245 -0 0.03595" quat="0.707107 -0 0.707107 0"/>
             </body>
@@ -365,134 +254,93 @@
         </body>
       </body>
       <!-- Link hip_roll_assembly_2 -->
-      <body name="hip_roll_assembly_2" pos="-0.019 -0.035 0.0459409" quat="0.99991 -0 -0 -0.0134231">
+      <body name="hip_roll_assembly_2" pos="-0.019 -0.035 0.0459409" quat="1 -0 -0 0">
         <!-- Joint from trunk_assembly to hip_roll_assembly_2 -->
-        <joint axis="0 0 1" name="right_hip_yaw" type="hinge" range="-0.49675179100727773 0.5504457601893199"/>
+        <joint axis="0 0 1" name="right_hip_yaw" type="hinge" range="-0.5235987755982988 0.5235987755982988"/>
         <inertial pos="0.000795081 -5.46541e-06 -0.03306" mass="0.06648" fullinertia="2.44411e-05 2.81818e-05 1.42687e-05 2.357e-09 -3.81059e-07 -7.5e-09"/>
         <!-- Part roll_motor_bottom_2 -->
         <geom type="mesh" class="visual" pos="-0 -0.035 0.01905" quat="1 0 -0 -0" mesh="roll_motor_bottom" material="roll_motor_bottom_material"/>
-        <geom type="mesh" class="collision" pos="-0 -0.035 0.01905" quat="1 0 -0 -0" mesh="roll_motor_bottom" material="roll_motor_bottom_material"/>
         <!-- Part roll_motor_top_2 -->
-        <geom type="mesh" class="visual" pos="-0 -0.035 0.01905" quat="1 0 -0 0" mesh="roll_motor_top" material="roll_motor_top_material"/>
-        <geom type="mesh" class="collision" pos="-0 -0.035 0.01905" quat="1 0 -0 0" mesh="roll_motor_top" material="roll_motor_top_material"/>
+        <geom type="mesh" class="visual" pos="0 -0.035 0.01905" quat="1 0 0 0" mesh="roll_motor_top" material="roll_motor_top_material"/>
         <!-- Part wj_wk00_0123middlecase_56_11 -->
         <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
         <!-- Part drive_palonier_11 -->
-        <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
         <!-- Part wj_wk00_0124bottomcase_45_11 -->
         <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
         <!-- Part wj_wk00_0122topcabinetcase_95_11 -->
         <geom type="mesh" class="visual" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-        <geom type="mesh" class="collision" pos="0.0096 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
         <!-- Part passive_palonier_11 -->
-        <geom type="mesh" class="visual" pos="0.0125 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-        <geom type="mesh" class="collision" pos="0.0125 0 -0.020515" quat="0.5 -0.5 -0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
         <!-- Link right_roll_to_pitch_assembly -->
-        <body name="right_roll_to_pitch_assembly" pos="0.01905 0 -0.046015" quat="0.510749 -0.489015 -0.510749 0.489015">
+        <body name="right_roll_to_pitch_assembly" pos="0.01905 0 -0.046015" quat="0.5 -0.5 -0.5 0.5">
           <!-- Joint from hip_roll_assembly_2 to right_roll_to_pitch_assembly -->
-          <joint axis="0 0 1" name="right_hip_roll" type="hinge" range="-0.3928600268002094 0.47980459919695534"/>
+          <joint axis="0 0 1" name="right_hip_roll" type="hinge" range="-0.4363323129985824 0.4363323129985824"/>
           <inertial pos="-0.0507497 -0.000417205 0.0204377" mass="0.07516" fullinertia="2.52676e-05 4.15738e-05 2.82863e-05 -1.31172e-07 7.32857e-07 -8.9468e-08"/>
           <!-- Part right_roll_to_pitch -->
           <geom type="mesh" class="visual" pos="0.035 -0.065 0.01905" quat="0.5 0.5 0.5 -0.5" mesh="right_roll_to_pitch" material="right_roll_to_pitch_material"/>
-          <geom type="mesh" class="collision" pos="0.035 -0.065 0.01905" quat="0.5 0.5 0.5 -0.5" mesh="right_roll_to_pitch" material="right_roll_to_pitch_material"/>
           <!-- Part wj_wk00_0123middlecase_56_12 -->
-          <geom type="mesh" class="visual" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-          <geom type="mesh" class="collision" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
+          <geom type="mesh" class="visual" pos="-0.0647 0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
           <!-- Part drive_palonier_12 -->
-          <geom type="mesh" class="visual" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-          <geom type="mesh" class="collision" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
           <!-- Part wj_wk00_0124bottomcase_45_12 -->
-          <geom type="mesh" class="visual" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-          <geom type="mesh" class="collision" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
+          <geom type="mesh" class="visual" pos="-0.0647 0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
           <!-- Part wj_wk00_0122topcabinetcase_95_12 -->
-          <geom type="mesh" class="visual" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-          <geom type="mesh" class="collision" pos="-0.0647 -0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
+          <geom type="mesh" class="visual" pos="-0.0647 0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
           <!-- Part passive_palonier_12 -->
-          <geom type="mesh" class="visual" pos="-0.0676 0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-          <geom type="mesh" class="collision" pos="-0.0676 0 0.00961" quat="0.5 -0.5 0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
           <!-- Link knee_and_ankle_assembly_3 -->
-          <body name="knee_and_ankle_assembly_3" pos="-0.07415 -0 0.03511" quat="0.68339 -0.181597 0.68339 -0.181597">
+          <body name="knee_and_ankle_assembly_3" pos="-0.07415 0 0.03511" quat="0.707107 -0 0.707107 -0">
             <!-- Joint from right_roll_to_pitch_assembly to knee_and_ankle_assembly_3 -->
-            <joint axis="0 0 1" name="right_hip_pitch" type="hinge" range="-0.004144314122259574 1.7411849378720698"/>
+            <joint axis="0 0 1" name="right_hip_pitch" type="hinge" range="-0.5235987755982988 1.2217304763960306"/>
             <inertial pos="0.00253369 0.0390636 0.010809" mass="0.12407" fullinertia="0.000212363 7.93324e-05 0.000225619 2.68706e-05 3.9656e-06 -2.17407e-05"/>
             <!-- Part right_cache -->
-            <geom type="mesh" class="visual" pos="0.01606 -0.065 0.1092" quat="0.707107 0.707107 -0 0" mesh="right_cache" material="right_cache_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 -0.065 0.1092" quat="0.707107 0.707107 -0 0" mesh="right_cache" material="right_cache_material"/>
+            <geom type="mesh" class="visual" pos="0.01606 -0.065 0.1092" quat="0.707107 0.707107 0 0" mesh="right_cache" material="right_cache_material"/>
             <!-- Part leg_spacer_3 -->
-            <geom type="mesh" class="visual" pos="0.01606 -0.14365 -0.07215" quat="0.707107 0.707107 -0 -0" mesh="leg_spacer" material="leg_spacer_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 -0.14365 -0.07215" quat="0.707107 0.707107 -0 -0" mesh="leg_spacer" material="leg_spacer_material"/>
+            <geom type="mesh" class="visual" pos="0.01606 -0.14365 -0.07215" quat="0.707107 0.707107 0 0" mesh="leg_spacer" material="leg_spacer_material"/>
             <!-- Part left_knee_to_ankle_right_sheet_3 -->
-            <geom type="mesh" class="visual" pos="0.01606 -0.14365 -0.07205" quat="0.707107 0.707107 0 -0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 -0.14365 -0.07205" quat="0.707107 0.707107 0 -0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
+            <geom type="mesh" class="visual" pos="0.01606 -0.14365 -0.07205" quat="0.707107 0.707107 0 0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
             <!-- Part left_knee_to_ankle_left_sheet_3 -->
-            <geom type="mesh" class="visual" pos="0.01606 -0.14365 -0.07205" quat="0.707107 0.707107 -0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
-            <geom type="mesh" class="collision" pos="0.01606 -0.14365 -0.07205" quat="0.707107 0.707107 -0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
+            <geom type="mesh" class="visual" pos="0.01606 -0.14365 -0.07205" quat="0.707107 0.707107 0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
             <!-- Part wj_wk00_0123middlecase_56_13 -->
-            <geom type="mesh" class="visual" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-            <geom type="mesh" class="collision" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
+            <geom type="mesh" class="visual" pos="0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
             <!-- Part drive_palonier_13 -->
-            <geom type="mesh" class="visual" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-            <geom type="mesh" class="collision" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="drive_palonier" material="drive_palonier_material"/>
             <!-- Part wj_wk00_0124bottomcase_45_13 -->
-            <geom type="mesh" class="visual" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-            <geom type="mesh" class="collision" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
+            <geom type="mesh" class="visual" pos="0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
             <!-- Part wj_wk00_0122topcabinetcase_95_13 -->
-            <geom type="mesh" class="visual" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-            <geom type="mesh" class="collision" pos="-0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
+            <geom type="mesh" class="visual" pos="0 0.05315 0.02755" quat="0.5 0.5 -0.5 -0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
             <!-- Part passive_palonier_13 -->
-            <geom type="mesh" class="visual" pos="-0 0.05315 0.03045" quat="0.5 0.5 -0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-            <geom type="mesh" class="collision" pos="-0 0.05315 0.03045" quat="0.5 0.5 -0.5 -0.5" mesh="passive_palonier" material="passive_palonier_material"/>
             <!-- Link knee_and_ankle_assembly_4 -->
-            <body name="knee_and_ankle_assembly_4" pos="-0 0.07865 0.037" quat="0 0.891894 0.452245 -0">
+            <body name="knee_and_ankle_assembly_4" pos="0 0.07865 0.037" quat="0 1 -0 0">
               <!-- Joint from knee_and_ankle_assembly_3 to knee_and_ankle_assembly_4 -->
-              <joint axis="0 0 1" name="right_knee" type="hinge" range="-0.6322356314272604 2.5093570221625328"/>
+              <joint axis="0 0 1" name="right_knee" type="hinge" range="-1.5707963267948948 1.5707963267948983"/>
               <inertial pos="5.01859e-06 -0.0577465 0.0181136" mass="0.07259" fullinertia="4.99575e-05 1.87273e-05 4.23932e-05 1.0382e-08 2.252e-09 8.8105e-08"/>
               <!-- Part leg_spacer_4 -->
-              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10925" quat="0.707107 -0.707107 0 0" mesh="leg_spacer" material="leg_spacer_material"/>
-              <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10925" quat="0.707107 -0.707107 0 0" mesh="leg_spacer" material="leg_spacer_material"/>
+              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10925" quat="0.707107 -0.707107 0 -0" mesh="leg_spacer" material="leg_spacer_material"/>
               <!-- Part left_knee_to_ankle_right_sheet_4 -->
-              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 -0 0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
-              <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 -0 0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
+              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 -0" mesh="left_knee_to_ankle_right_sheet" material="left_knee_to_ankle_right_sheet_material"/>
               <!-- Part left_knee_to_ankle_left_sheet_4 -->
-              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
-              <geom type="mesh" class="collision" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
+              <geom type="mesh" class="visual" pos="0.01606 0.14365 0.10915" quat="0.707107 -0.707107 -0 0" mesh="left_knee_to_ankle_left_sheet" material="left_knee_to_ankle_left_sheet_material"/>
               <!-- Part wj_wk00_0123middlecase_56_14 -->
               <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0123middlecase_56" material="wj_wk00_0123middlecase_56_material"/>
               <!-- Part drive_palonier_14 -->
-              <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="drive_palonier" material="drive_palonier_material"/>
               <!-- Part wj_wk00_0124bottomcase_45_14 -->
               <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0124bottomcase_45" material="wj_wk00_0124bottomcase_45_material"/>
               <!-- Part wj_wk00_0122topcabinetcase_95_14 -->
               <geom type="mesh" class="visual" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
-              <geom type="mesh" class="collision" pos="-0 -0.05315 0.00955" quat="0.5 -0.5 -0.5 0.5" mesh="wj_wk00_0122topcabinetcase_95" material="wj_wk00_0122topcabinetcase_95_material"/>
               <!-- Part passive_palonier_14 -->
-              <geom type="mesh" class="visual" pos="0 -0.05315 0.00665" quat="0.5 -0.5 -0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
-              <geom type="mesh" class="collision" pos="0 -0.05315 0.00665" quat="0.5 -0.5 -0.5 0.5" mesh="passive_palonier" material="passive_palonier_material"/>
               <!-- Link foot_assembly_2 -->
-              <body name="foot_assembly_2" pos="-0 -0.07865 0.0001" quat="0.918311 0 -0 -0.39586">
+              <body name="foot_assembly_2" pos="-0 -0.07865 0.0001" quat="1 0 -0 -0">
                 <!-- Joint from knee_and_ankle_assembly_4 to foot_assembly_2 -->
-                <joint axis="0 0 1" name="right_ankle" type="hinge" range="-0.756789027859214 2.384803625730579"/>
+                <joint axis="0 0 1" name="right_ankle" type="hinge" range="-1.570796326794894 1.5707963267948992"/>
                 <inertial pos="0.0110718 -0.0246608 0.0190626" mass="0.07524" fullinertia="1.87482e-05 6.74427e-05 6.061e-05 1.58839e-06 -6.524e-09 5.6739e-08"/>
                 <!-- Part foot_side_2 -->
                 <geom type="mesh" class="visual" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_side" material="foot_side_material"/>
-                <geom type="mesh" class="collision" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_side" material="foot_side_material"/>
                 <!-- Part foot_bottom_tpu_2 -->
                 <geom type="mesh" class="visual" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_tpu" material="foot_bottom_tpu_material"/>
                 <geom type="mesh" class="collision" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_tpu" material="foot_bottom_tpu_material"/>
                 <!-- Part foot_bottom_pla_2 -->
                 <geom type="mesh" class="visual" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_pla" material="foot_bottom_pla_material"/>
-                <geom type="mesh" class="collision" pos="0.01656 0.2228 0.10955" quat="0.707107 -0.707107 -0 -0" mesh="foot_bottom_pla" material="foot_bottom_pla_material"/>
                 <!-- Part foot_top_2 -->
                 <geom type="mesh" class="visual" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_top" material="foot_top_material"/>
-                <geom type="mesh" class="collision" pos="0.01606 0.2223 0.10905" quat="0.707107 -0.707107 -0 -0" mesh="foot_top" material="foot_top_material"/>
                 <!-- Frame right_foot -->
-                <site group="3" name="right_foot" pos="0.0005 -0.036225 0.01955" quat="0.707107 -0.707107 -0 -0"/>
+                <site group="3" name="right_foot" pos="0.0005 -0.036225 0.01955" quat="0.707107 -0.707107 -0 0"/>
               </body>
             </body>
           </body>
@@ -501,48 +349,46 @@
     </body>
   </worldbody>
   <asset>
-    <mesh file="body_front.stl"/>
-    <mesh file="body_middle_top.stl"/>
-    <mesh file="foot_bottom_pla.stl"/>
-    <mesh file="trunk_bottom.stl"/>
-    <mesh file="holder.stl"/>
-    <mesh file="trunk_top.stl"/>
-    <mesh file="board.stl"/>
-    <mesh file="head_bot_sheet.stl"/>
-    <mesh file="battery_pack_lid.stl"/>
-    <mesh file="bno055.stl"/>
-    <mesh file="body_back.stl"/>
-    <mesh file="wj_wk00_0124bottomcase_45.stl"/>
-    <mesh file="foot_side.stl"/>
-    <mesh file="sg90.stl"/>
-    <mesh file="neck_left_sheet.stl"/>
-    <mesh file="raspberrypizerow.stl"/>
-    <mesh file="body_middle_bottom.stl"/>
-    <mesh file="foot_bottom_tpu.stl"/>
-    <mesh file="neck_right_sheet.stl"/>
-    <mesh file="leg_spacer.stl"/>
-    <mesh file="head.stl"/>
-    <mesh file="head_yaw_to_roll.stl"/>
-    <mesh file="left_knee_to_ankle_left_sheet.stl"/>
     <mesh file="power_switch.stl"/>
-    <mesh file="roll_motor_top.stl"/>
-    <mesh file="cell.stl"/>
-    <mesh file="wj_wk00_0122topcabinetcase_95.stl"/>
+    <mesh file="neck_left_sheet.stl"/>
     <mesh file="right_roll_to_pitch.stl"/>
-    <mesh file="right_cache.stl"/>
-    <mesh file="foot_top.stl"/>
-    <mesh file="left_knee_to_ankle_right_sheet.stl"/>
-    <mesh file="head_pitch_to_yaw.stl"/>
-    <mesh file="roll_bearing.stl"/>
+    <mesh file="wj_wk00_0122topcabinetcase_95.stl"/>
+    <mesh file="head.stl"/>
+    <mesh file="holder.stl"/>
     <mesh file="wj_wk00_0123middlecase_56.stl"/>
-    <mesh file="left_cache.stl"/>
-    <mesh file="head_roll_mount.stl"/>
-    <mesh file="left_roll_to_pitch.stl"/>
+    <mesh file="foot_side.stl"/>
     <mesh file="bms.stl"/>
+    <mesh file="foot_bottom_tpu.stl"/>
+    <mesh file="left_cache.stl"/>
+    <mesh file="cell.stl"/>
+    <mesh file="bno055.stl"/>
     <mesh file="usb_c_charger.stl"/>
-    <mesh file="passive_palonier.stl"/>
-    <mesh file="drive_palonier.stl"/>
+    <mesh file="battery_pack_lid.stl"/>
+    <mesh file="body_middle_bottom.stl"/>
+    <mesh file="board.stl"/>
+    <mesh file="roll_motor_top.stl"/>
+    <mesh file="leg_spacer.stl"/>
+    <mesh file="trunk_top.stl"/>
+    <mesh file="left_roll_to_pitch.stl"/>
+    <mesh file="body_middle_top.stl"/>
+    <mesh file="head_bot_sheet.stl"/>
+    <mesh file="trunk_bottom.stl"/>
+    <mesh file="neck_right_sheet.stl"/>
+    <mesh file="body_front.stl"/>
+    <mesh file="raspberrypizerow.stl"/>
+    <mesh file="body_back.stl"/>
+    <mesh file="foot_top.stl"/>
+    <mesh file="right_cache.stl"/>
     <mesh file="roll_motor_bottom.stl"/>
+    <mesh file="head_roll_mount.stl"/>
+    <mesh file="wj_wk00_0124bottomcase_45.stl"/>
+    <mesh file="head_pitch_to_yaw.stl"/>
+    <mesh file="left_knee_to_ankle_right_sheet.stl"/>
+    <mesh file="left_knee_to_ankle_left_sheet.stl"/>
+    <mesh file="head_yaw_to_roll.stl"/>
+    <mesh file="roll_bearing.stl"/>
+    <mesh file="foot_bottom_pla.stl"/>
+    <mesh file="sg90.stl"/>
     <material name="body_front_material" rgba="0.917647 0.917647 0.917647 1"/>
     <material name="usb_c_charger_material" rgba="0.615686 0.811765 0.929412 1"/>
     <material name="body_back_material" rgba="0.917647 0.917647 0.917647 1"/>
@@ -559,10 +405,8 @@
     <material name="cell_material" rgba="0.615686 0.811765 0.929412 1"/>
     <material name="holder_material" rgba="0.647059 0.647059 0.647059 1"/>
     <material name="wj_wk00_0123middlecase_56_material" rgba="0.247059 0.243137 0.243137 1"/>
-    <material name="drive_palonier_material" rgba="0.623529 0.666667 0.701961 1"/>
     <material name="wj_wk00_0124bottomcase_45_material" rgba="0.247059 0.243137 0.243137 1"/>
     <material name="wj_wk00_0122topcabinetcase_95_material" rgba="0.247059 0.243137 0.243137 1"/>
-    <material name="passive_palonier_material" rgba="0.623529 0.666667 0.701961 1"/>
     <material name="roll_motor_bottom_material" rgba="0.647059 0.647059 0.647059 1"/>
     <material name="roll_motor_top_material" rgba="0.901961 0.901961 0.901961 1"/>
     <material name="left_roll_to_pitch_material" rgba="0.909804 0.572549 0.164706 1"/>
